@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Momodou Saidou Jallow | Computer Science Student & Technology Builder</title>
+<meta name="description" content="Momodou Saidou Jallow is a second-year Computer Science student at DUNIS Africa in Dakar, building AI applications and exploring cloud and AI agent security.">
+<meta name="keywords" content="Momodou Saidou Jallow, portfolio, computer science, AI, cybersecurity, Dakar, Senegal, MIRA, Calibur AI, JobPilot">
+<meta name="author" content="Momodou Saidou Jallow">
+<meta property="og:title" content="Momodou Saidou Jallow | Technology Builder">
+<meta property="og:description" content="AI applications, backend services and a long-term focus on cloud and AI agent security.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e1114">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e1114; --panel:#161b20; --line:#262d34; --text:#d9dee3; --muted:#8c97a1; --silver:#eef1f4; --cyan:#4fd1d9; --cyan-dim:rgba(79,209,217,.12);
+  --display:"Bricolage Grotesque","Segoe UI",Helvetica,Arial,sans-serif; --body:"Hanken Grotesk","Segoe UI",Helvetica,Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);color:var(--silver);line-height:1.1;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.75rem}
+h3{font-size:1.3rem;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:68ch}
+section{padding:5rem 0;border-top:1px solid var(--line)}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:rgba(14,17,20,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:700 1.1rem var(--display);color:var(--silver);text-decoration:none}
+.links{display:flex;gap:1.4rem;font-size:.95rem}
+.links a{text-decoration:none;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--cyan)}
+@media(max-width:820px){nav{height:auto;padding:.6rem 0;flex-direction:column;align-items:flex-start;gap:.3rem}.links{overflow-x:auto;width:100%;gap:1.1rem;padding-bottom:.3rem;white-space:nowrap}html{scroll-padding-top:calc(100px + env(safe-area-inset-top,0px))}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:7rem 0 4rem;border-top:0;position:relative;overflow:hidden}
+.hero-grid{display:flex;align-items:center;gap:2.5rem;flex-wrap:wrap-reverse}.photo{width:170px;height:170px;border-radius:50%;object-fit:cover;border:2px solid var(--cyan);box-shadow:0 0 0 6px var(--cyan-dim);flex:none}@media(max-width:600px){.photo{width:120px;height:120px}}
+.hero h1{font-size:clamp(2.6rem,8vw,5.5rem);max-width:12ch}
+.hero .role{color:var(--muted);margin:1.4rem 0 1rem;font-size:1.15rem}
+.hero .lead{font-size:1.2rem;color:var(--text);max-width:52ch}
+.blade{position:absolute;left:0;bottom:2.2rem;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--silver) 40%,var(--cyan));transform-origin:left;animation:draw 1.6s cubic-bezier(.2,.8,.2,1) both}
+.blade::after{content:"";position:absolute;right:0;top:-5px;border-left:14px solid var(--cyan);border-top:6px solid transparent;border-bottom:6px solid transparent}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:6px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:.97rem;color:var(--silver);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--cyan);background:var(--cyan-dim)}
+.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#071013}
+.btn.primary:hover{background:#7fe3e9}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+
+/* projects */
+.grid{display:grid;gap:1.25rem}
+.project{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.75rem}
+.project.flagship{border-color:rgba(79,209,217,.45);display:grid;gap:1rem}
+.feature-row{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.status{display:inline-block;font-size:.82rem;font-weight:600;padding:.2rem .65rem;border-radius:99px;border:1px solid var(--line);color:var(--muted);margin-bottom:.9rem}
+.status.live{color:var(--cyan);border-color:rgba(79,209,217,.5);background:var(--cyan-dim)}
+.status.done{color:var(--silver)}
+.tag{color:var(--muted);font-size:.92rem;margin:.3rem 0 .9rem}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1.1rem;padding:0;list-style:none}
+.stack li{font-size:.85rem;padding:.15rem .6rem;border-radius:5px;background:#1d242b;color:var(--text)}
+.plinks{display:flex;gap:1.2rem;flex-wrap:wrap;font-weight:600;font-size:.95rem}
+.plinks a{color:var(--cyan);text-decoration:none;border-bottom:1px solid transparent}
+.plinks a:hover{border-color:var(--cyan)}
+.plinks .na{color:var(--muted);font-weight:500}
+
+/* skills */
+.skills{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.skill{border-left:2px solid var(--line);padding-left:1.1rem}
+.skill:hover{border-color:var(--cyan)}
+.skill h3{font-size:1.1rem;margin-bottom:.5rem}
+.skill ul{margin:0;padding:0;list-style:none;color:var(--text)}
+.skill li{padding:.1rem 0}
+.note{color:var(--muted);font-size:.95rem;margin-top:1.75rem}
+
+/* lists */
+.timeline{display:grid;gap:1.25rem}
+.item{border-bottom:1px solid var(--line);padding-bottom:1.25rem}
+.item:last-child{border:0}
+.item .meta{color:var(--muted);font-size:.93rem;margin-bottom:.4rem}
+.results{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.results span{font-size:.88rem;padding:.2rem .65rem;border:1px solid var(--line);border-radius:5px}
+.empty{border:1px dashed var(--line);border-radius:10px;padding:1.25rem 1.5rem;color:var(--muted)}
+.empty strong{color:var(--text)}
+
+/* contact */
+.contact-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin:1.5rem 0}
+.contact-list a,.contact-list div{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;text-decoration:none;transition:border-color .2s;word-break:break-word}
+.contact-list a:hover{border-color:var(--cyan)}
+.contact-list small{display:block;color:var(--muted);font-size:.85rem}
+.contact-list span{color:var(--silver);font-weight:600}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#home">Momodou S. Jallow</a>
+      <div class="links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#events">Events</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+    <div>
+    <h1>Momodou Saidou Jallow</h1>
+    <p class="role">Computer Science student and technology builder in Dakar, Senegal</p>
+    <p class="lead">I build AI-powered web apps and backend services, and I’m working toward a career in cloud and AI agent security.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    </div>
+    <img class="photo" alt="Portrait of Momodou Saidou Jallow" src="data:image/jpeg;base64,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">
+    </div>
+  </div>
+  <div class="blade" aria-hidden="true"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I’m a second-year Computer Science student at DUNIS Africa with a strong interest in software development, artificial intelligence, cybersecurity and technology entrepreneurship.</p>
+    <p>I like exploring emerging technologies, building practical applications and turning ideas into digital products. My experience includes AI-powered apps, backend services, working with APIs and deploying web applications.</p>
+    <p>My long-term interests are cloud security, AI agent security and building technology businesses.</p>
+    <p class="note">Languages: English, French, Spanish</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <h2>Featured projects</h2>
+    <div class="grid">
+      <!-- MIRA -->
+      <article class="project flagship">
+        <div>
+          <span class="status live">Launched</span>
+          <h3>MIRA</h3>
+          <p class="tag">My Intelligent Record Assistant</p>
+          <p>A personal AI memory and life-intelligence app that helps people organize their thoughts, plans, tasks and ideas. It remembers useful context and acts as a calm, second-brain style assistant. Built as a web product, with Claude as a coding assistant during development.</p>
+          <ul class="stack"><li>Claude API (Anthropic)</li><li>Supabase</li><li>Vercel</li></ul>
+          <div class="plinks"><a href="https://mira-ashen.vercel.app/" target="_blank" rel="noopener">Live demo</a></div>
+        </div>
+      </article>
+
+      <!-- CALIBUR AI -->
+      <article class="project flagship">
+        <div>
+          <span class="status done">Completed and submitted</span>
+          <h3>Calibur AI</h3>
+          <p class="tag">Minimal AI chat application · CS121 Capstone, Fall 2026</p>
+          <p>A minimal browser-based AI chat app, originally called Minimal AI Chat. It has new chats, saved chat history, AI model access through OpenRouter, a responsive interface and .txt file upload as a bonus feature. Presented in a five-minute demonstration followed by implementation questions.</p>
+          <ul class="stack"><li>HTML</li><li>CSS</li><li>Vanilla JavaScript</li><li>OpenRouter API</li><li>GitHub</li><li>Netlify</li></ul>
+          <div class="plinks"><a href="https://calibur-ai.netlify.app" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/momodousjallow12345-hub/mini-ai-chat" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+      <div class="feature-row">
+        <!-- JOBPILOT -->
+        <article class="project">
+          <span class="status">In development, rebuilding</span>
+          <h3>JobPilot</h3>
+          <p class="tag">AI skill-to-job matcher</p>
+          <p>A planned career platform that connects young people in Africa with relevant jobs. Target markets: Senegal, The Gambia, Nigeria, Ghana and Côte d’Ivoire. Planned features include skill-to-job matching, a Skill Gap Analyzer, career recommendations, community features, English and French support, and a Career Boost subscription idea. Not yet launched.</p>
+        </article>
+
+        <!-- C API -->
+        <article class="project">
+          <span class="status done">Completed coursework</span>
+          <h3>C HTTP API service</h3>
+          <p class="tag">CS121 backend project · cs121-api-c-student</p>
+          <p>A backend HTTP API written in C with the Mongoose networking library, containerized with Docker, deployed to Render and tested with Postman.</p>
+          <ul class="stack"><li>C</li><li>Mongoose</li><li>Docker</li><li>Render</li><li>Postman</li></ul>
+          <div class="plinks"><a href="https://cs121-api-c-student.onrender.com/" target="_blank" rel="noopener">Live API</a></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical skills</h2>
+    <p>My programming level is beginner to intermediate. Here is what I’ve used in real projects and what I’m still learning.</p>
+    <div class="skills">
+      <div class="skill"><h3>Programming and web</h3><ul><li>C</li><li>HTML and CSS</li><li>JavaScript</li><li>Python (fundamentals)</li></ul></div>
+      <div class="skill"><h3>AI and APIs</h3><ul><li>OpenRouter API integration</li><li>Claude API integration</li><li>AI application prototyping</li></ul></div>
+      <div class="skill"><h3>Development tools</h3><ul><li>Git and GitHub</li><li>Visual Studio Code</li><li>Postman</li></ul></div>
+      <div class="skill"><h3>Backend and hosting</h3><ul><li>Mongoose (C)</li><li>Docker</li><li>Render, Netlify, Vercel</li></ul></div>
+      <div class="skill"><h3>Data and platforms</h3><ul><li>Supabase</li><li>Google Colab</li><li>Browser localStorage</li></ul></div>
+      <div class="skill"><h3>Currently learning</h3><ul><li>Cybersecurity</li><li>Cloud security</li><li>AI agent security</li></ul></div>
+    </div>
+    <h3 style="margin:3rem 0 1.25rem">Soft skills</h3>
+    <div class="skills">
+      <div class="skill"><h3>Multilingual communication</h3><p>Comfortable working in English, French and Spanish.</p></div>
+      <div class="skill"><h3>Self-directed learning</h3><p>I teach myself new tools and ship projects, from AI apps to a C backend.</p></div>
+      <div class="skill"><h3>Problem solving</h3><p>I break big ideas into small working pieces and keep iterating.</p></div>
+      <div class="skill"><h3>Presenting</h3><p>Experience demonstrating my work and answering technical questions.</p></div>
+      <div class="skill"><h3>Adaptability</h3><p>Quick to pick up new technologies and work across different stacks.</p></div>
+      <div class="skill"><h3>Entrepreneurial mindset</h3><p>I like turning ideas into products that solve real problems.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="item">
+        <h3>DUNIS Africa, University of International Studies</h3>
+        <div class="meta">Bachelor’s in Computer Science · Second year · Since 2025</div>
+        <p>Focus on computer science, programming, software development and cybersecurity.</p>
+      </div>
+      <div class="item">
+        <h3>Le Collège Bilingue Ngor, Dakar</h3>
+        <div class="meta">IB programme · Graduated July 2025</div>
+      </div>
+      <div class="item">
+        <h3>GOMYCODE</h3>
+        <div class="meta">Training</div>
+        <p>Python training with practical work in Google Colab.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="wrap">
+    <h2>Certifications and training</h2>
+    <div class="timeline">
+      <!-- To add a certificate, copy one .item block below -->
+      <div class="item">
+        <h3>Git certificate</h3>
+        <div class="meta">Issued via GitKaren</div>
+      </div>
+      <div class="item">
+        <h3>Meta security course</h3>
+      </div>
+      <div class="item">
+        <h3>Python training, GOMYCODE</h3>
+        <div class="meta">Training programme with practical work in Google Colab</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="wrap">
+    <h2>Events and activities</h2>
+    <div class="timeline">
+      <div class="item">
+        <h3>CS121 Capstone demonstration</h3>
+        <div class="meta">Academic presentation · Fall 2026</div>
+        <p>Five-minute live demo of Calibur AI followed by questions on the implementation.</p>
+      </div>
+    </div>
+    <!-- To add an event, copy an .item block above -->
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests">
+  <div class="wrap">
+    <h2>Professional interests</h2>
+    <div class="skills">
+      <div class="skill"><h3>Cloud security</h3><p>Cloud infrastructure and architecture, identity management and securing cloud environments.</p></div>
+      <div class="skill"><h3>AI agent security</h3><p>Permissions, tools and vulnerabilities of autonomous AI systems and agents.</p></div>
+      <div class="skill"><h3>Cybersecurity</h3><p>Building the knowledge and hands-on skills to protect digital systems.</p></div>
+      <div class="skill"><h3>Artificial intelligence</h3><p>AI-powered applications, intelligent assistants and practical integrations.</p></div>
+      <div class="skill"><h3>Software development</h3><p>Building useful products and steadily improving my programming.</p></div>
+      <div class="skill"><h3>Technology entrepreneurship</h3><p>Companies and products that solve real problems, especially in African markets.</p></div>
+    </div>
+    <p class="note">Long-term goal: develop cybersecurity expertise and eventually build a cybersecurity business and technology learning initiatives.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I’m open to conversations about projects, learning opportunities and collaboration.</p>
+    <div class="contact-list">
+      <a href="mailto:momodousjallow12345@gmail.com"><small>Email</small><span>momodousjallow12345@gmail.com</span></a>
+      <a href="tel:+221777493450"><small>Phone / WhatsApp</small><span>+221 777 49 34 50</span></a>
+      <a href="https://github.com/momodousjallow12345-hub" target="_blank" rel="noopener"><small>GitHub</small><span>momodousjallow12345-hub</span></a>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://mira-ashen.vercel.app" target="_blank" rel="noopener">Visit MIRA</a>
+      <a class="btn" href="https://calibur-ai.netlify.app" target="_blank" rel="noopener">Visit Calibur AI</a>
+      <!-- To add a CV, add a button here linking to your CV file -->
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Momodou Saidou Jallow · Dakar, Senegal</div>
+</footer>
+</body>
+</html>
